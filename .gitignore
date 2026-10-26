@@ -47,3 +47,7 @@ out/
 npm-debug.log*
 coverage/
 .nyc_output/
+.obsidian/
+
+data.bak/
+*.diff
