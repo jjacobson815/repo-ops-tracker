@@ -51,3 +51,10 @@ coverage/
 
 data.bak/
 *.diff
+
+# Runtime data (replaces data/.gitignore). Real boards/tasks live here; never commit.
+/data/*.json
+/data/*.db*
+/data/*.sqlite*
+/data/*.bak*
+/data/*.tmp
